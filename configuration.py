@@ -1,4 +1,4 @@
-URL_SERVICE = 'https://8e4676ee-4e70-47f2-8e87-0391df2c8cc6.serverhub.praktikum-services.ru'
+URL_SERVICE = 'https://13db2ec0-664d-4155-84a9-e05ce7ce75da.serverhub.praktikum-services.ru'
 
 CREATE_ORDER = '/api/v1/orders'
 
